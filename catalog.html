@@ -1,97 +1,14 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Каталог товаров с подробными карточками и сравнением характеристик.">
-  <title>Каталог товаров — Учебный интернет-магазин</title>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/products.js" defer></script>
-  <script src="js/catalog.js" defer></script>
-</head>
-<body>
-  <header class="site-header">
-    <div class="site-header__inner">
-      <a class="site-header__logo" href="index.html">ToadsFrog</a>
-      <nav class="site-nav" aria-label="Основная навигация">
-        <ul class="site-nav__list">
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Главная</a></li>
-          <li class="site-nav__item"><a class="site-nav__link site-nav__link--active" href="catalog.html" aria-current="page">Каталог</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="contacts.html">Контакты</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html#advantages">Преимущества</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html#popular">Популярные товары</a></li>
-          <li class="site-nav__item"><a class="site-nav__link" href="index.html#contacts">Обратная связь</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main>
-    <nav class="breadcrumbs" aria-label="Хлебные крошки">
-      <a class="breadcrumbs__link" href="index.html">Главная</a>
-      <span class="breadcrumbs__current">Каталог</span>
-    </nav>
-
-    <section class="section">
-      <h1>Каталог товаров</h1>
-      <p>Откройте товар, чтобы посмотреть описание и характеристики, или выберите несколько товаров для сравнения.</p>
-    </section>
-
-    <section class="catalog-compare-guide" aria-labelledby="compare-guide-title">
-      <div>
-        <h2 id="compare-guide-title">Сравнение товаров</h2>
-        <p>Отметьте от двух до четырёх товаров в каталоге, чтобы сопоставить их характеристики.</p>
-        <p id="comparison-message" class="catalog-compare__message" aria-live="polite">
-          Отметьте товары в каталоге, чтобы сравнить их характеристики.
-        </p>
-      </div>
-      <div class="catalog-compare-guide__actions">
-        <a class="button button--primary" href="#comparison">Перейти к сравнению</a>
-        <button class="button button--secondary" id="compare-clear" type="button">Очистить выбор</button>
-      </div>
-    </section>
-
-    <section class="catalog-layout" aria-labelledby="catalog-title">
-      <aside class="catalog-filters">
-        <h2>Фильтры</h2>
-        <form class="filters-form" id="filters-form">
-          <fieldset>
-            <legend>Категория</legend>
-            <div id="category-filters"></div>
-          </fieldset>
-          <fieldset>
-            <legend>Цена, руб.</legend>
-            <label for="price-from">От</label>
-            <input id="price-from" name="price-from" type="number" min="0" placeholder="0">
-            <label for="price-to">До</label>
-            <input id="price-to" name="price-to" type="number" min="0" placeholder="Без ограничения">
-          </fieldset>
-          <button class="button button--primary" type="submit">Применить</button>
-          <button class="button button--secondary" id="filters-clear" type="button">Сбросить фильтры</button>
-        </form>
-      </aside>
-
-      <section class="catalog-products">
-        <h2 id="catalog-title">Список товаров</h2>
-        <p id="filter-results" class="catalog-compare__message" aria-live="polite"></p>
-        <div class="products-grid" id="products-grid"></div>
-      </section>
-    </section>
-
-    <section class="catalog-compare" id="comparison" aria-labelledby="comparison-title">
-      <h2 id="comparison-title">Таблица сравнения характеристик</h2>
-      <div class="comparison-table-wrap">
-        <table class="comparison-table" id="comparison-table" hidden>
-          <caption class="visually-hidden">Сравнение выбранных товаров</caption>
-        </table>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <p>&copy; 2026 Учебный проект. Все права защищены.</p>
-    <p>Дисциплина: Фронтенд и бэкенд разработка</p>
-  </footer>
-  <a class="back-to-top" href="#" aria-label="Вернуться к началу страницы">Наверх</a>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f2ec" />
+    <meta name="description" content="Каталог обуви FORMA: кроссовки, кеды, ботинки, туфли и сандалии." />
+    <title>Каталог — FORMA</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>

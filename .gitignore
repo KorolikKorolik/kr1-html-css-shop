@@ -15,3 +15,7 @@ Thumbs.db
 # Переменные окружения
 .env
 .env.*
+
+# Build output and dependencies
+node_modules/
+dist/
